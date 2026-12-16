@@ -9,7 +9,7 @@
 | 4 | Rasoul Kazemi | [rasoulkazemi@aut.ac.ir](mailto:rasoulkazemi@aut.ac.ir) |
 | 5 | [Reza Adinepour](https://github.com/RezaAdinepour) | [adinepour@aut.ac.ir](mailto:adinepour@aut.ac.ir) |
 | 6 | Fateme Sanei | [fa.sanei34@gmail.com](mailto:fa.sanei34@gmail.com) |
-| 7 | [Arefe Gholami](https://github.com/ArefeGholami) | [arefegh@aut.ac.ir](mailto:arefegh@aut.ac.ir) |
+| 7 | [Arefe Gholami](https://github.com/arefegh4) | [arefegh@aut.ac.ir](mailto:arefegh@aut.ac.ir) |
 
 
 
